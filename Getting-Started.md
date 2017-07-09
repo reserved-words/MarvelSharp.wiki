@@ -4,7 +4,7 @@ To access the API using MarvelSharp, first create a new instance of the ApiServi
 
     var apiService = new ApiService("1234", "abcd");
 
-All the API methods provided by Marvel can now be accessed using asynchronous methods on this service. For instance, to get a list of all Marvel Comics characters:
+All the API methods provided by Marvel can now be accessed using asynchronous methods on this service. For instance, to get a list of all Marvel characters:
 
     var apiService = new ApiService("1234", "abcd");
     var response = apiService.GetAllCharactersAsync().Result;
