@@ -1,4 +1,4 @@
-MarvelSharp is a C# library that allows you to easily retrieve and work with data from the Marvel Comics API, and this wiki will provide a brief overview of how to use the library. 
+MarvelSharp is a C# library that allows you to easily retrieve and work with data from the Marvel Comics API. This wiki will provide a brief overview of how to use the library. 
 
 1. [Getting Started](https://github.com/reserved-words/MarvelSharp/wiki/Getting-Started/)
 
