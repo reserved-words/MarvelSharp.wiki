@@ -12,7 +12,7 @@ To specify the offset of the records to be returned, use the offset parameter. S
     var apiService = new ApiService("1234","abcd");
     var response = apiService.GetAllCreatorsAsync(5, 10).Result;
 
-Each method accepts a third optional parameter whose type depends on the resource being requested, e.g. when requesting comics, filter criteria must be passed as a parameter of type ComicCriteria. There are multiple properties on this class, any or all of which can be populated to specify the filters required. To return only comics whose title starts with B and whose resource was modified since January 1st 2017:
+Each method accepts a third optional parameter whose type depends on the resource being requested, e.g. when requesting comics, filter criteria must be passed as a parameter of type ComicCriteria. There are multiple properties on this class, any or all of which can be populated to specify the filters required. To return only comics whose titles start with B and which were modified since January 1st 2017:
 
     var apiService = new ApiService("1234","abcd");
     var criteria = new ComicCriteria
