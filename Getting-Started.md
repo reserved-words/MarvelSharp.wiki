@@ -22,7 +22,7 @@ The `Response<T>` object has properties indicating whether the call succeeded, a
         Console.WriteLine(response.Status);
     }
 
-If the response was successful, information about the data returned will be available in the Data property of the response. This includes the number of records returned, how many records belong to this dataset in total, and so on:
+If the response was successful, information about the data returned will be available in the Data property of the response:
 
     var apiService = new ApiService("1234", "abcd");
     var response = apiService.GetAllCharactersAsync().Result; 
