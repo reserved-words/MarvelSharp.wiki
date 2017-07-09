@@ -1,6 +1,6 @@
 In the Getting Started section we requested all characters from the Marvel API. Since we didn't pass any arguments to the service method, our request returned the first page of results, with the default number of records per page, and no filters were applied to the results. We can be more specific about the data requested by specifying one or more parameters.
 
-Every method on ApiService accepts three optional parameters - limit and offset, both integers, and a criteria object, whose class depends on the type of data being requested. The only exceptions are the methods to retrieve one specific resource by ID - these methods will only accept the resource's ID as an argument.
+Every method on ApiService accepts three optional parameters - limit and offset (both integers), and a criteria object whose type depends on the type of data being requested. The only exceptions are the methods to retrieve one specific resource by ID - these methods will only accept the resource's ID as an argument.
 
 To specify the number of records to be returned, use the limit parameter. So to request the first five records only:
 
