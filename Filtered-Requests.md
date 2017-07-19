@@ -5,12 +5,12 @@ Every method on ApiService accepts three optional parameters - limit and offset 
 To specify the number of records to be returned, use the limit parameter. So to request the first five records only:
 
     var apiService = new ApiService("1234","abcd");
-    var response = apiService.GetAllCreatorsAsync(5).Result;
+    var response = await apiService.GetAllCreatorsAsync(5);
 
 To specify the offset of the records to be returned, use the offset parameter. So to request the third page of records, with five records per page, specify an offset of 10 records:
 
     var apiService = new ApiService("1234","abcd");
-    var response = apiService.GetAllCreatorsAsync(5, 10).Result;
+    var response = await apiService.GetAllCreatorsAsync(5, 10);
 
 Each method accepts a third optional parameter whose type depends on the resource being requested, e.g. when requesting comics, filter criteria must be passed as a parameter of type ComicCriteria. There are multiple properties on this class, any or all of which can be populated to specify the filters required. To return only comics whose titles start with B and which were modified since January 1st 2017:
 
@@ -20,4 +20,4 @@ Each method accepts a third optional parameter whose type depends on the resourc
         TitleStartsWith = "B",
         ModifiedSince = new DateTime(2017,1,1)
     };
-    var response = apiService.GetAllComicsAsync(5, 10, criteria).Result;
+    var response = await apiService.GetAllComicsAsync(5, 10, criteria);
