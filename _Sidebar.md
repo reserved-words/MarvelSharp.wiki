@@ -11,3 +11,5 @@
 ### Other Resources
 
 [Marvel Comics API Documentation](https://developer.marvel.com/docs)
+
+[MarvelSharp on NuGet](https://www.nuget.org/packages/MarvelSharp/1.0.0)
