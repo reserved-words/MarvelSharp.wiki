@@ -7,14 +7,14 @@ To access the API using MarvelSharp, first create a new instance of the ApiServi
 All the API methods provided by Marvel can now be accessed using asynchronous methods on this service. For instance, to get a list of all Marvel characters:
 
     var apiService = new ApiService("1234", "abcd");
-    var response = apiService.GetAllCharactersAsync().Result;
+    var response = await apiService.GetAllCharactersAsync();
 
 Each method returns its result inside a generic wrapper `Response<T>` object, where T is the type of the data requested (so in the above case, T would be `List<Character>`). 
 
 The `Response<T>` object has properties indicating whether the call succeeded, and if not, why:
 
     var apiService = new ApiService("1234", "abcd");
-    var response = apiService.GetAllCharactersAsync().Result; 
+    var response = await apiService.GetAllCharactersAsync(); 
     
     if (!response.Success)
     {
@@ -25,7 +25,7 @@ The `Response<T>` object has properties indicating whether the call succeeded, a
 If the response was successful, information about the data returned will be available in the Data property of the response:
 
     var apiService = new ApiService("1234", "abcd");
-    var response = apiService.GetAllCharactersAsync().Result; 
+    var response = await apiService.GetAllCharactersAsync(); 
    
     if (response.Success)
     {
@@ -38,7 +38,7 @@ If the response was successful, information about the data returned will be avai
 The data itself - in this case a list of characters - can be accessed using the Result property of response.Data:
 
     var apiService = new ApiService("1234", "abcd");
-    var response = apiService.GetAllCharactersAsync().Result; 
+    var response = await apiService.GetAllCharactersAsync(); 
    
     if (response.Success)
     {
