@@ -119,37 +119,37 @@ Retrieves a list of all stories. Optionally specify a limit, offset and filter c
 
     public async Task<Response<Character>> GetCharacterByIdAsync(int characterId)
 
-Retrieves details of a the specified character. The character ID must be provided.
+Retrieves details of the specified character. The character ID must be provided.
 
 ### GetComicByIdAsync
 
     public async Task<Response<Comic>> GetComicByIdAsync(int comicId)
 
-Retrieves details of a the specified comic. The comic ID must be provided.
+Retrieves details of the specified comic. The comic ID must be provided.
 
 ### GetCreatorByIdAsync
 
     public async Task<Response<Creator>> GetCreatorByIdAsync(int creatorId)
 
-Retrieves details of a the specified creator. The creatorID must be provided.
+Retrieves details of the specified creator. The creator ID must be provided.
 
 ### GetEventByIdAsync
 
     public async Task<Response<Event>> GetEventByIdAsync(int eventId)
 
-Retrieves details of a the specified event. The event ID must be provided.
+Retrieves details of the specified event. The event ID must be provided.
 
 ### GetSeriesByIdAsync
 
     public async Task<Response<Series>> GetSeriesByIdAsync(int seriesId)
 
-Retrieves details of a the specified series. The series ID must be provided.
+Retrieves details of the specified series. The series ID must be provided.
 
 ### GetStoryByIdAsync
 
     public async Task<Response<Story>> GetStoryByIdAsync(int storyId)
 
-Retrieves details of a the specified story. The story ID must be provided.
+Retrieves details of the specified story. The story ID must be provided.
 
 ### GetCharacterComicsAsync
 
